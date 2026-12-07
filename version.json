@@ -1,11 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "1.8.0.3",
-  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v1.8.0.3/MyArchive-1.8.0.3.apk",
-  "sha256": "b5c1b730fd06db5030277b1e8f336199ed043ac90dd24260d2b88f89a147e721",
+  "versionCode": 26,
+  "versionName": "1.8.0.4",
+  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v1.8.0.4/MyArchive-1.8.0.4.apk",
+  "sha256": "d6d855439a098aece7688550fadffb83e6dfc02c4d706b6b289f9b383111b64b",
   "changelog": [
-    "Плавная прокрутка в читалке комиксов вернулась",
-    "Страницы готовятся заранее, миниатюры не мешают чтению",
-    "Всё из 1.8.0.2 на месте: сетка, «Продолжить», закладки, «Следующий комикс»"
+    "12 новых комиксов с официальными постерами и описаниями",
+    "«Джинкс», «Опасный круглосуточный магазин», «Шпинель» и ещё девять",
+    "Плавная прокрутка в читалке из 1.8.0.3 на месте"
   ]
 }
