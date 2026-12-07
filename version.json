@@ -1,12 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "1.8.0.2",
-  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v1.8.0.2/MyArchive-1.8.0.2.apk",
-  "sha256": "a1ce448acf635a499ac8241cbd5e10908518db49af2ef544a8ccb81de0ad6360",
+  "versionCode": 25,
+  "versionName": "1.8.0.3",
+  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v1.8.0.3/MyArchive-1.8.0.3.apk",
+  "sha256": "b5c1b730fd06db5030277b1e8f336199ed043ac90dd24260d2b88f89a147e721",
   "changelog": [
-    "10 новых комиксов с постерами и описаниями",
-    "Комиксы сеткой и ряд «Продолжить»",
-    "Фильтры «Читаю», «Не начато», «Скачано»",
-    "Миниатюры страниц, закладки и «Следующий комикс» в читалке"
+    "Плавная прокрутка в читалке комиксов вернулась",
+    "Страницы готовятся заранее, миниатюры не мешают чтению",
+    "Всё из 1.8.0.2 на месте: сетка, «Продолжить», закладки, «Следующий комикс»"
   ]
 }
