@@ -5,15 +5,186 @@
    "id": "i-am-groot",
    "title": "Я есть Грут",
    "folder": "Я есть Грут",
+   "originalTitle": "I Am Groot",
    "original": "I Am Groot",
    "year": "2022–2023",
-   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/i-am-groot/poster.jpg",
+   "type": "мультсериал",
+   "countries": [
+    "США"
+   ],
+   "genres": [
+    "мультфильм",
+    "короткометражка",
+    "фантастика",
+    "фэнтези",
+    "комедия",
+    "боевик",
+    "приключения"
+   ],
+   "age": "6+",
+   "premiere": "10 августа 2022 в мире",
+   "ratings": {
+    "kinopoisk": "7.1",
+    "imdb": "6.7"
+   },
    "tags": [
     "мультфильм",
     "marvel",
     "6+"
    ],
-   "description": "Анимационные короткометражки Marvel Studios для Disney+ о приключениях малыша Грута — от первых шагов до встреч с самыми необычными обитателями галактики."
+   "aliases": [
+    "I Am Groot",
+    "I.Am.Groot",
+    "Я - Грут"
+   ],
+   "description": "Анимационные короткометражки Marvel Studios для Disney+ о приключениях малыша Грута — от первых шагов до встреч с самыми необычными обитателями галактики.",
+   "seasons": [
+    {
+     "number": 1,
+     "episodes": [
+      {
+       "number": 1,
+       "title": "Groot's First Steps",
+       "airDate": "2022-08-10"
+      },
+      {
+       "number": 2,
+       "title": "The Little Guy",
+       "airDate": "2022-08-10"
+      },
+      {
+       "number": 3,
+       "title": "Groot's Pursuit",
+       "airDate": "2022-08-10"
+      },
+      {
+       "number": 4,
+       "title": "Groot Takes a Bath",
+       "airDate": "2022-08-10"
+      },
+      {
+       "number": 5,
+       "title": "Magnum Opus",
+       "airDate": "2022-08-10"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "episodes": [
+      {
+       "number": 1,
+       "title": "Are You My Groot?",
+       "airDate": "2023-09-06"
+      },
+      {
+       "number": 2,
+       "title": "Groot Noses Around",
+       "airDate": "2023-09-06"
+      },
+      {
+       "number": 3,
+       "title": "Groot's Snow Day",
+       "airDate": "2023-09-06"
+      },
+      {
+       "number": 4,
+       "title": "Groot's Sweet Treat",
+       "airDate": "2023-09-06"
+      },
+      {
+       "number": 5,
+       "title": "Groot and the Great Prophecy",
+       "airDate": "2023-09-06"
+      }
+     ]
+    }
+   ],
+   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/i-am-groot/poster.jpg"
+  },
+  {
+   "id": "trevozhny-zvonok",
+   "title": "Тревожный звонок",
+   "folder": "Тревожный звонок",
+   "originalTitle": "Calls",
+   "original": "Calls",
+   "year": "2021",
+   "type": "мультсериал",
+   "countries": [
+    "Франция",
+    "США"
+   ],
+   "genres": [
+    "мультфильм",
+    "ужасы",
+    "фантастика",
+    "триллер",
+    "драма",
+    "детектив"
+   ],
+   "age": "18+",
+   "premiere": "19 марта 2021 в мире",
+   "ratings": {
+    "kinopoisk": "7.8",
+    "imdb": "7.7"
+   },
+   "tags": [
+    "сериал"
+   ],
+   "description": "Группа незнакомцев сталкивается с таинственными событиями в преддверии апокалипсиса.",
+   "seasons": [
+    {
+     "number": 1,
+     "episodes": [
+      {
+       "number": 1,
+       "title": "The End",
+       "airDate": "2021-03-19"
+      },
+      {
+       "number": 2,
+       "title": "The Beginning",
+       "airDate": "2021-03-19"
+      },
+      {
+       "number": 3,
+       "title": "Pedro Across the Street",
+       "airDate": "2021-03-19"
+      },
+      {
+       "number": 4,
+       "title": "It's All in Your Head",
+       "airDate": "2021-03-19"
+      },
+      {
+       "number": 5,
+       "title": "Me, Myself and Darlene",
+       "airDate": "2021-03-19"
+      },
+      {
+       "number": 6,
+       "title": "The Universe Did It",
+       "airDate": "2021-03-19"
+      },
+      {
+       "number": 7,
+       "title": "Mom",
+       "airDate": "2021-03-19"
+      },
+      {
+       "number": 8,
+       "title": "Is There a Scientist on the Plane?",
+       "airDate": "2021-03-19"
+      },
+      {
+       "number": 9,
+       "title": "Leap Year Girl",
+       "airDate": "2021-03-19"
+      }
+     ]
+    }
+   ],
+   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/trevozhny-zvonok/poster.jpg"
   }
  ]
 }
