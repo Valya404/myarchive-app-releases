@@ -1,7 +1,19 @@
 {
- "schema": 1,
- "seriesVersion": 1,
- "updatedAt": "2026-12-10T09:15:00+03:00",
- "_comment": "Ручные правки раздела «Серии» в приложении My Archive. Пусто = приложение само находит серии (по блоку «Все части серии» в постах и по заголовкам). Пример: {\"name\":\"Название серии\",\"posts\":[111,222,333]} — задать серию и порядок частей по ID постов; {\"name\":\"Название\",\"hidden\":true} — скрыть серию; \"labels\":{\"111\":\"Часть 1\"} — подписи.",
- "series": []
+ "version": 1,
+ "series": [
+  {
+   "id": "i-am-groot",
+   "title": "Я есть Грут",
+   "folder": "Я есть Грут",
+   "original": "I Am Groot",
+   "year": "2022–2023",
+   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/i-am-groot/poster.jpg",
+   "tags": [
+    "мультфильм",
+    "marvel",
+    "6+"
+   ],
+   "description": "Анимационные короткометражки Marvel Studios для Disney+ о приключениях малыша Грута — от первых шагов до встреч с самыми необычными обитателями галактики."
+  }
+ ]
 }
