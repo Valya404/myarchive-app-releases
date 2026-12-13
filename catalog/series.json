@@ -246,6 +246,40 @@
    ],
    "description": "Сборник городских легенд из разных уголков Соединённых Штатов.",
    "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/50-shtatov-strakha/poster.jpg"
+  },
+  {
+   "id": "russian-doll",
+   "title": "Жизни матрёшки",
+   "folder": "Жизни матрёшки",
+   "originalTitle": "Russian Doll",
+   "original": "Russian Doll",
+   "year": "2019",
+   "type": "сериал",
+   "countries": [
+    "США",
+    "Венгрия"
+   ],
+   "genres": [
+    "комедия",
+    "фантастика",
+    "детектив",
+    "драма"
+   ],
+   "age": "18+",
+   "premiere": "1 февраля 2019 в мире",
+   "ratings": {
+    "kinopoisk": "7.3",
+    "imdb": "7.7"
+   },
+   "tags": [
+    "сериал"
+   ],
+   "aliases": [
+    "Russian Doll",
+    "RussianDoll"
+   ],
+   "description": "На вечеринке по поводу своего 36-летия Надя стоит перед зеркалом в ванной. Вскоре она выйдет к гостям, пообщается с друзьями, пожалуется на сбежавшего кота, приятно проведёт вечер и погибнет под колесами автомобиля, чтобы снова оказаться перед зеркалом в той самой ванной. Ситуация повторится снова и снова — каждый раз Надя умирает и приходит в себя в одном и том же месте, а разобраться в причинах этой временной петли и скоропостижно не скончаться оказывается не так-то просто.",
+   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/russian-doll/poster.jpg"
   }
  ]
 }
