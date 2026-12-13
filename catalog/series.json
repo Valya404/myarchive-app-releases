@@ -185,6 +185,67 @@
     }
    ],
    "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/trevozhny-zvonok/poster.jpg"
+  },
+  {
+   "id": "nachalo",
+   "title": "Начало",
+   "folder": "Начало",
+   "originalTitle": "Kai duan",
+   "original": "Kai duan",
+   "year": "2022",
+   "type": "сериал",
+   "countries": [
+    "Китай"
+   ],
+   "genres": [
+    "фантастика",
+    "триллер"
+   ],
+   "age": "18+",
+   "premiere": "11 января 2022 в мире",
+   "ratings": {
+    "kinopoisk": "8.1",
+    "imdb": "8.1"
+   },
+   "tags": [
+    "сериал"
+   ],
+   "aliases": [
+    "Kai duan",
+    "Kaiduan",
+    "Reset"
+   ],
+   "description": "Двое пассажиров пытаются предотвратить взрыв в автобусе. Китайский детектив о «дне сурка».",
+   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/nachalo/poster.jpg"
+  },
+  {
+   "id": "50-shtatov-strakha",
+   "title": "50 штатов страха",
+   "folder": "50 Штатов Страха",
+   "originalTitle": "50 States of Fright",
+   "original": "50 States of Fright",
+   "year": "2020",
+   "type": "сериал",
+   "countries": [
+    "США"
+   ],
+   "genres": [
+    "ужасы"
+   ],
+   "age": "18+",
+   "premiere": "6 апреля 2020 в мире",
+   "ratings": {
+    "kinopoisk": "6.0",
+    "imdb": "6.5"
+   },
+   "tags": [
+    "сериал"
+   ],
+   "aliases": [
+    "50 States of Fright"
+   ],
+   "description": "Сборник городских легенд из разных уголков Соединённых Штатов.",
+   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/50-shtatov-strakha/poster.jpg"
   }
  ]
 }
