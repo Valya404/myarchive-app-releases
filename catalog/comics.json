@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "catalogVersion": 14,
-  "updatedAt": "2026-12-29T13:20:58+03:00",
-  "contentHash": "f56b909677915e3c4a9bcada0b30abf95c2c33f73e9cbed8cc3fe273497cb26c",
+  "catalogVersion": 15,
+  "updatedAt": "2026-12-29T23:01:23+03:00",
+  "contentHash": "45a0220ef9dc9a7e1d1be59df08803aa7f5c985dc42fb91213bb6d211c698132",
   "source": {
     "name": "Яндекс Диск · Манхва",
     "link": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg",
     "sourceId": "ya:16233e42e1f4b8f6f7c3"
   },
-  "count": 1884,
+  "count": 1885,
   "comics": [
     {
       "id": "razdelish-so-mnoy-postel",
@@ -45220,6 +45220,31 @@
         "path": "comics/ya-ne-dlya-etogo-ustraivalsya-na-rabotu/poster.jpg",
         "bytes": 266258,
         "sha256": "b8e541d5da816d28c00868a8ebe21f5a640c7a7fe9e125119fe35d8db47c20be"
+      },
+      "screenshots": []
+    },
+    {
+      "id": "idealnaya-nenavist",
+      "comicId": "ya:16233e42e1f4b8f6f7c3|/Идеальная ненависть.pdf",
+      "file": "Идеальная ненависть.pdf",
+      "title": "Идеальная ненависть",
+      "description": "Первое впечатление Сонву о Со Идо свелось всего к трём вещам: гей, хамло и законченный шлюхарь.\n\nСонву устраивается на подработку в отделение дзюдо спортивного факультета. Там он сталкивается со звёздным спортсменом Со Идо, который без всякой видимой причины начинает бросать на него злобные взгляды и в конечном итоге добивается того, что Сонву увольняют.\n\nПотеряв работу в один день лишь из-за того, что он якобы «создаёт дискомфорт» для Со Идо, Сонву пытается объясниться и развеять недоразумение, но натыкается на холодное безразличие.\n\n– Мы совершенно чужие люди. Так что, будь добр, не называй меня хёном.\n\nДа с чего он, чёрт возьми, меня так ненавидит?",
+      "date": "28.12.2026",
+      "tags": [
+        "манхва",
+        "онгоинг",
+        "обновлено"
+      ],
+      "order": 1885,
+      "hidden": false,
+      "disk": {
+        "path": "/Идеальная ненависть.pdf",
+        "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%98%D0%B4%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BD%D0%B5%D0%BD%D0%B0%D0%B2%D0%B8%D1%81%D1%82%D1%8C.pdf"
+      },
+      "poster": {
+        "path": "comics/idealnaya-nenavist/poster.jpg",
+        "bytes": 719591,
+        "sha256": "f17e8cbc547b8032a7a317cc5b9717a6bed5a1a4c9a0dda98904f3644a1258d4"
       },
       "screenshots": []
     }
