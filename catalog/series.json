@@ -1,352 +1,487 @@
 {
- "version": 1,
- "series": [
-  {
-   "id": "i-am-groot",
-   "title": "Я есть Грут",
-   "folder": "Я есть Грут",
-   "originalTitle": "I Am Groot",
-   "original": "I Am Groot",
-   "year": "2022–2023",
-   "type": "мультсериал",
-   "countries": [
-    "США"
-   ],
-   "genres": [
-    "мультфильм",
-    "короткометражка",
-    "фантастика",
-    "фэнтези",
-    "комедия",
-    "боевик",
-    "приключения"
-   ],
-   "age": "6+",
-   "premiere": "10 августа 2022 в мире",
-   "ratings": {
-    "kinopoisk": "7.1",
-    "imdb": "6.7"
-   },
-   "tags": [
-    "мультфильм",
-    "marvel",
-    "6+"
-   ],
-   "aliases": [
-    "I Am Groot",
-    "I.Am.Groot",
-    "Я - Грут"
-   ],
-   "description": "Анимационные короткометражки Marvel Studios для Disney+ о приключениях малыша Грута — от первых шагов до встреч с самыми необычными обитателями галактики.",
-   "seasons": [
+  "version": 1,
+  "series": [
     {
-     "number": 1,
-     "episodes": [
-      {
-       "number": 1,
-       "title": "Groot's First Steps",
-       "airDate": "2022-08-10"
+      "id": "i-am-groot",
+      "title": "Я есть Грут",
+      "folder": "Я есть Грут",
+      "originalTitle": "I Am Groot",
+      "original": "I Am Groot",
+      "year": "2022–2023",
+      "type": "мультсериал",
+      "countries": [
+        "США"
+      ],
+      "genres": [
+        "мультфильм",
+        "короткометражка",
+        "фантастика",
+        "фэнтези",
+        "комедия",
+        "боевик",
+        "приключения"
+      ],
+      "age": "6+",
+      "premiere": "10 августа 2022 в мире",
+      "ratings": {
+        "kinopoisk": "7.1",
+        "imdb": "6.7"
       },
-      {
-       "number": 2,
-       "title": "The Little Guy",
-       "airDate": "2022-08-10"
-      },
-      {
-       "number": 3,
-       "title": "Groot's Pursuit",
-       "airDate": "2022-08-10"
-      },
-      {
-       "number": 4,
-       "title": "Groot Takes a Bath",
-       "airDate": "2022-08-10"
-      },
-      {
-       "number": 5,
-       "title": "Magnum Opus",
-       "airDate": "2022-08-10"
-      }
-     ]
+      "tags": [
+        "мультфильм",
+        "marvel",
+        "6+"
+      ],
+      "aliases": [
+        "I Am Groot",
+        "I.Am.Groot",
+        "Я - Грут"
+      ],
+      "description": "Анимационные короткометражки Marvel Studios для Disney+ о приключениях малыша Грута — от первых шагов до встреч с самыми необычными обитателями галактики.",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Groot's First Steps",
+              "airDate": "2022-08-10"
+            },
+            {
+              "number": 2,
+              "title": "The Little Guy",
+              "airDate": "2022-08-10"
+            },
+            {
+              "number": 3,
+              "title": "Groot's Pursuit",
+              "airDate": "2022-08-10"
+            },
+            {
+              "number": 4,
+              "title": "Groot Takes a Bath",
+              "airDate": "2022-08-10"
+            },
+            {
+              "number": 5,
+              "title": "Magnum Opus",
+              "airDate": "2022-08-10"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Are You My Groot?",
+              "airDate": "2023-09-06"
+            },
+            {
+              "number": 2,
+              "title": "Groot Noses Around",
+              "airDate": "2023-09-06"
+            },
+            {
+              "number": 3,
+              "title": "Groot's Snow Day",
+              "airDate": "2023-09-06"
+            },
+            {
+              "number": 4,
+              "title": "Groot's Sweet Treat",
+              "airDate": "2023-09-06"
+            },
+            {
+              "number": 5,
+              "title": "Groot and the Great Prophecy",
+              "airDate": "2023-09-06"
+            }
+          ]
+        }
+      ],
+      "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/i-am-groot/poster.jpg"
     },
     {
-     "number": 2,
-     "episodes": [
-      {
-       "number": 1,
-       "title": "Are You My Groot?",
-       "airDate": "2023-09-06"
+      "id": "trevozhny-zvonok",
+      "title": "Тревожный звонок",
+      "folder": "Тревожный звонок",
+      "originalTitle": "Calls",
+      "original": "Calls",
+      "year": "2021",
+      "type": "мультсериал",
+      "countries": [
+        "Франция",
+        "США"
+      ],
+      "genres": [
+        "мультфильм",
+        "ужасы",
+        "фантастика",
+        "триллер",
+        "драма",
+        "детектив"
+      ],
+      "age": "18+",
+      "premiere": "19 марта 2021 в мире",
+      "ratings": {
+        "kinopoisk": "7.8",
+        "imdb": "7.7"
       },
-      {
-       "number": 2,
-       "title": "Groot Noses Around",
-       "airDate": "2023-09-06"
-      },
-      {
-       "number": 3,
-       "title": "Groot's Snow Day",
-       "airDate": "2023-09-06"
-      },
-      {
-       "number": 4,
-       "title": "Groot's Sweet Treat",
-       "airDate": "2023-09-06"
-      },
-      {
-       "number": 5,
-       "title": "Groot and the Great Prophecy",
-       "airDate": "2023-09-06"
-      }
-     ]
-    }
-   ],
-   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/i-am-groot/poster.jpg"
-  },
-  {
-   "id": "trevozhny-zvonok",
-   "title": "Тревожный звонок",
-   "folder": "Тревожный звонок",
-   "originalTitle": "Calls",
-   "original": "Calls",
-   "year": "2021",
-   "type": "мультсериал",
-   "countries": [
-    "Франция",
-    "США"
-   ],
-   "genres": [
-    "мультфильм",
-    "ужасы",
-    "фантастика",
-    "триллер",
-    "драма",
-    "детектив"
-   ],
-   "age": "18+",
-   "premiere": "19 марта 2021 в мире",
-   "ratings": {
-    "kinopoisk": "7.8",
-    "imdb": "7.7"
-   },
-   "tags": [
-    "сериал"
-   ],
-   "description": "Группа незнакомцев сталкивается с таинственными событиями в преддверии апокалипсиса.",
-   "seasons": [
+      "tags": [
+        "сериал"
+      ],
+      "description": "Группа незнакомцев сталкивается с таинственными событиями в преддверии апокалипсиса.",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "The End",
+              "airDate": "2021-03-19"
+            },
+            {
+              "number": 2,
+              "title": "The Beginning",
+              "airDate": "2021-03-19"
+            },
+            {
+              "number": 3,
+              "title": "Pedro Across the Street",
+              "airDate": "2021-03-19"
+            },
+            {
+              "number": 4,
+              "title": "It's All in Your Head",
+              "airDate": "2021-03-19"
+            },
+            {
+              "number": 5,
+              "title": "Me, Myself and Darlene",
+              "airDate": "2021-03-19"
+            },
+            {
+              "number": 6,
+              "title": "The Universe Did It",
+              "airDate": "2021-03-19"
+            },
+            {
+              "number": 7,
+              "title": "Mom",
+              "airDate": "2021-03-19"
+            },
+            {
+              "number": 8,
+              "title": "Is There a Scientist on the Plane?",
+              "airDate": "2021-03-19"
+            },
+            {
+              "number": 9,
+              "title": "Leap Year Girl",
+              "airDate": "2021-03-19"
+            }
+          ]
+        }
+      ],
+      "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/trevozhny-zvonok/poster.jpg"
+    },
     {
-     "number": 1,
-     "episodes": [
-      {
-       "number": 1,
-       "title": "The End",
-       "airDate": "2021-03-19"
+      "id": "nachalo",
+      "title": "Начало",
+      "folder": "Начало",
+      "originalTitle": "Kai duan",
+      "original": "Kai duan",
+      "year": "2022",
+      "type": "сериал",
+      "countries": [
+        "Китай"
+      ],
+      "genres": [
+        "фантастика",
+        "триллер"
+      ],
+      "age": "18+",
+      "premiere": "11 января 2022 в мире",
+      "ratings": {
+        "kinopoisk": "8.1",
+        "imdb": "8.1"
       },
-      {
-       "number": 2,
-       "title": "The Beginning",
-       "airDate": "2021-03-19"
+      "tags": [
+        "сериал"
+      ],
+      "aliases": [
+        "Kai duan",
+        "Kaiduan",
+        "Reset"
+      ],
+      "description": "Двое пассажиров пытаются предотвратить взрыв в автобусе. Китайский детектив о «дне сурка».",
+      "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/nachalo/poster.jpg"
+    },
+    {
+      "id": "50-shtatov-strakha",
+      "title": "50 штатов страха",
+      "folder": "50 Штатов Страха",
+      "originalTitle": "50 States of Fright",
+      "original": "50 States of Fright",
+      "year": "2020",
+      "type": "сериал",
+      "countries": [
+        "США"
+      ],
+      "genres": [
+        "ужасы"
+      ],
+      "age": "18+",
+      "premiere": "6 апреля 2020 в мире",
+      "ratings": {
+        "kinopoisk": "6.0",
+        "imdb": "6.5"
       },
-      {
-       "number": 3,
-       "title": "Pedro Across the Street",
-       "airDate": "2021-03-19"
+      "tags": [
+        "сериал"
+      ],
+      "aliases": [
+        "50 States of Fright"
+      ],
+      "description": "Сборник городских легенд из разных уголков Соединённых Штатов.",
+      "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/50-shtatov-strakha/poster.jpg"
+    },
+    {
+      "id": "russian-doll",
+      "title": "Жизни матрёшки",
+      "folder": "Жизни матрёшки",
+      "originalTitle": "Russian Doll",
+      "original": "Russian Doll",
+      "year": "2019",
+      "type": "сериал",
+      "countries": [
+        "США",
+        "Венгрия"
+      ],
+      "genres": [
+        "комедия",
+        "фантастика",
+        "детектив",
+        "драма"
+      ],
+      "age": "18+",
+      "premiere": "1 февраля 2019 в мире",
+      "ratings": {
+        "kinopoisk": "7.3",
+        "imdb": "7.7"
       },
-      {
-       "number": 4,
-       "title": "It's All in Your Head",
-       "airDate": "2021-03-19"
+      "tags": [
+        "сериал"
+      ],
+      "aliases": [
+        "Russian Doll",
+        "RussianDoll"
+      ],
+      "description": "На вечеринке по поводу своего 36-летия Надя стоит перед зеркалом в ванной. Вскоре она выйдет к гостям, пообщается с друзьями, пожалуется на сбежавшего кота, приятно проведёт вечер и погибнет под колесами автомобиля, чтобы снова оказаться перед зеркалом в той самой ванной. Ситуация повторится снова и снова — каждый раз Надя умирает и приходит в себя в одном и том же месте, а разобраться в причинах этой временной петли и скоропостижно не скончаться оказывается не так-то просто.",
+      "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/russian-doll/poster.jpg"
+    },
+    {
+      "id": "zlo",
+      "title": "Зло",
+      "folder": "Зло",
+      "originalTitle": "Evil",
+      "original": "Evil",
+      "year": "2019",
+      "type": "сериал",
+      "countries": [
+        "США"
+      ],
+      "genres": [
+        "ужасы",
+        "триллер",
+        "драма",
+        "криминал",
+        "детектив"
+      ],
+      "age": "18+",
+      "premiere": "26 сентября 2019 в мире",
+      "ratings": {
+        "kinopoisk": "7.6",
+        "imdb": "7.7"
       },
-      {
-       "number": 5,
-       "title": "Me, Myself and Darlene",
-       "airDate": "2021-03-19"
+      "tags": [
+        "сериал"
+      ],
+      "aliases": [
+        "Evil"
+      ],
+      "description": "В центре сюжета — психолог, специализирующийся на событиях, которые пресса квалифицирует как «чудо». Реально ли этим явлениям нет объяснения или их все-таки можно научно обосновать? Компанию скептически настроенной девушке составят священник и мутноватого вида «синий воротничок». Они сошлись, лед и пламень, то есть холодное научное знание и мистика — чета Кинг предлагает включиться в очередную увлекательную борьбу противоположностей",
+      "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/zlo/poster.jpg"
+    },
+    {
+      "id": "supernatural",
+      "title": "Сверхъестественное",
+      "folder": "Сверхъестественное",
+      "originalTitle": "Supernatural",
+      "original": "Supernatural",
+      "year": "2005–2020",
+      "type": "сериал",
+      "countries": [
+        "США"
+      ],
+      "genres": [
+        "фэнтези",
+        "ужасы",
+        "детектив",
+        "драма",
+        "боевик",
+        "приключения"
+      ],
+      "age": "18+",
+      "premiere": "13 сентября 2005 в мире",
+      "ratings": {
+        "kinopoisk": "8.2",
+        "imdb": "8.4"
       },
-      {
-       "number": 6,
-       "title": "The Universe Did It",
-       "airDate": "2021-03-19"
+      "tags": [
+        "сериал"
+      ],
+      "aliases": [
+        "Supernatural"
+      ],
+      "description": "Сериал рассказывает о приключениях братьев Сэма и Дина Винчестеров, которые путешествуют по Соединённым Штатам на чёрном автомобиле Chevrolet Impala 1967 года, расследуют паранормальные явления, многие из которых основаны на американских городских легендах и фольклоре, и сражаются с порождениями зла, такими как демоны и призраки.",
+      "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/supernatural/poster.jpg"
+    },
+    {
+      "id": "stranger-things",
+      "title": "Очень странные дела",
+      "folder": "Очень странные дела",
+      "originalTitle": "Stranger Things",
+      "original": "Stranger Things",
+      "year": "2016–2025",
+      "type": "сериал",
+      "countries": [
+        "США"
+      ],
+      "genres": [
+        "ужасы",
+        "фантастика",
+        "фэнтези",
+        "триллер",
+        "драма",
+        "детектив"
+      ],
+      "age": "16+",
+      "premiere": "15 июля 2016 в мире",
+      "ratings": {
+        "kinopoisk": "8.3",
+        "imdb": "8.6"
       },
-      {
-       "number": 7,
-       "title": "Mom",
-       "airDate": "2021-03-19"
-      },
-      {
-       "number": 8,
-       "title": "Is There a Scientist on the Plane?",
-       "airDate": "2021-03-19"
-      },
-      {
-       "number": 9,
-       "title": "Leap Year Girl",
-       "airDate": "2021-03-19"
-      }
-     ]
+      "tags": [
+        "сериал",
+        "ужасы",
+        "фантастика",
+        "триллер"
+      ],
+      "aliases": [
+        "Stranger Things",
+        "Stranger.Things"
+      ],
+      "description": "1980-е годы, тихий провинциальный городок Хоукинс в штате Индиана. Размеренную жизнь нарушает таинственное исчезновение мальчика по имени Уилл. Пока его мать, местный шериф и друзья ведут поиски, в городе появляется загадочная девочка со сверхъестественными способностями, а следы приводят к секретной правительственной лаборатории и пугающему параллельному миру.",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Глава первая: Исчезновение Уилла Байерса",
+              "airDate": "2016-07-15"
+            },
+            {
+              "number": 2,
+              "title": "Глава вторая: Чудачка на Мэйпл-стрит",
+              "airDate": "2016-07-15"
+            },
+            {
+              "number": 3,
+              "title": "Глава третья: Привет, Холли",
+              "airDate": "2016-07-15"
+            },
+            {
+              "number": 4,
+              "title": "Глава четвёртая: Труп",
+              "airDate": "2016-07-15"
+            },
+            {
+              "number": 5,
+              "title": "Глава пятая: Блоха и акробат",
+              "airDate": "2016-07-15"
+            },
+            {
+              "number": 6,
+              "title": "Глава шестая: Чудовище",
+              "airDate": "2016-07-15"
+            },
+            {
+              "number": 7,
+              "title": "Глава седьмая: Ванная",
+              "airDate": "2016-07-15"
+            },
+            {
+              "number": 8,
+              "title": "Глава восьмая: Обратная сторона",
+              "airDate": "2016-07-15"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Глава первая: Безумная Макс",
+              "airDate": "2017-10-27"
+            },
+            {
+              "number": 2,
+              "title": "Глава вторая: Кошелёк или жизнь, урод",
+              "airDate": "2017-10-27"
+            },
+            {
+              "number": 3,
+              "title": "Глава третья: Головастик",
+              "airDate": "2017-10-27"
+            },
+            {
+              "number": 4,
+              "title": "Глава четвёртая: Уилл Мудрый",
+              "airDate": "2017-10-27"
+            },
+            {
+              "number": 5,
+              "title": "Глава пятая: Диг Даг",
+              "airDate": "2017-10-27"
+            },
+            {
+              "number": 6,
+              "title": "Глава шестая: Шпион",
+              "airDate": "2017-10-27"
+            },
+            {
+              "number": 7,
+              "title": "Глава седьмая: Потерянная сестра",
+              "airDate": "2017-10-27"
+            },
+            {
+              "number": 8,
+              "title": "Глава восьмая: Свежеватель разума",
+              "airDate": "2017-10-27"
+            },
+            {
+              "number": 9,
+              "title": "Глава девятая: Ворота",
+              "airDate": "2017-10-27"
+            }
+          ]
+        }
+      ],
+      "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/stranger-things/poster.jpg"
     }
-   ],
-   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/trevozhny-zvonok/poster.jpg"
-  },
-  {
-   "id": "nachalo",
-   "title": "Начало",
-   "folder": "Начало",
-   "originalTitle": "Kai duan",
-   "original": "Kai duan",
-   "year": "2022",
-   "type": "сериал",
-   "countries": [
-    "Китай"
-   ],
-   "genres": [
-    "фантастика",
-    "триллер"
-   ],
-   "age": "18+",
-   "premiere": "11 января 2022 в мире",
-   "ratings": {
-    "kinopoisk": "8.1",
-    "imdb": "8.1"
-   },
-   "tags": [
-    "сериал"
-   ],
-   "aliases": [
-    "Kai duan",
-    "Kaiduan",
-    "Reset"
-   ],
-   "description": "Двое пассажиров пытаются предотвратить взрыв в автобусе. Китайский детектив о «дне сурка».",
-   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/nachalo/poster.jpg"
-  },
-  {
-   "id": "50-shtatov-strakha",
-   "title": "50 штатов страха",
-   "folder": "50 Штатов Страха",
-   "originalTitle": "50 States of Fright",
-   "original": "50 States of Fright",
-   "year": "2020",
-   "type": "сериал",
-   "countries": [
-    "США"
-   ],
-   "genres": [
-    "ужасы"
-   ],
-   "age": "18+",
-   "premiere": "6 апреля 2020 в мире",
-   "ratings": {
-    "kinopoisk": "6.0",
-    "imdb": "6.5"
-   },
-   "tags": [
-    "сериал"
-   ],
-   "aliases": [
-    "50 States of Fright"
-   ],
-   "description": "Сборник городских легенд из разных уголков Соединённых Штатов.",
-   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/50-shtatov-strakha/poster.jpg"
-  },
-  {
-   "id": "russian-doll",
-   "title": "Жизни матрёшки",
-   "folder": "Жизни матрёшки",
-   "originalTitle": "Russian Doll",
-   "original": "Russian Doll",
-   "year": "2019",
-   "type": "сериал",
-   "countries": [
-    "США",
-    "Венгрия"
-   ],
-   "genres": [
-    "комедия",
-    "фантастика",
-    "детектив",
-    "драма"
-   ],
-   "age": "18+",
-   "premiere": "1 февраля 2019 в мире",
-   "ratings": {
-    "kinopoisk": "7.3",
-    "imdb": "7.7"
-   },
-   "tags": [
-    "сериал"
-   ],
-   "aliases": [
-    "Russian Doll",
-    "RussianDoll"
-   ],
-   "description": "На вечеринке по поводу своего 36-летия Надя стоит перед зеркалом в ванной. Вскоре она выйдет к гостям, пообщается с друзьями, пожалуется на сбежавшего кота, приятно проведёт вечер и погибнет под колесами автомобиля, чтобы снова оказаться перед зеркалом в той самой ванной. Ситуация повторится снова и снова — каждый раз Надя умирает и приходит в себя в одном и том же месте, а разобраться в причинах этой временной петли и скоропостижно не скончаться оказывается не так-то просто.",
-   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/russian-doll/poster.jpg"
-  },
-  {
-   "id": "zlo",
-   "title": "Зло",
-   "folder": "Зло",
-   "originalTitle": "Evil",
-   "original": "Evil",
-   "year": "2019",
-   "type": "сериал",
-   "countries": [
-    "США"
-   ],
-   "genres": [
-    "ужасы",
-    "триллер",
-    "драма",
-    "криминал",
-    "детектив"
-   ],
-   "age": "18+",
-   "premiere": "26 сентября 2019 в мире",
-   "ratings": {
-    "kinopoisk": "7.6",
-    "imdb": "7.7"
-   },
-   "tags": [
-    "сериал"
-   ],
-   "aliases": [
-    "Evil"
-   ],
-   "description": "В центре сюжета — психолог, специализирующийся на событиях, которые пресса квалифицирует как «чудо». Реально ли этим явлениям нет объяснения или их все-таки можно научно обосновать? Компанию скептически настроенной девушке составят священник и мутноватого вида «синий воротничок». Они сошлись, лед и пламень, то есть холодное научное знание и мистика — чета Кинг предлагает включиться в очередную увлекательную борьбу противоположностей",
-   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/zlo/poster.jpg"
-  },
-  {
-   "id": "supernatural",
-   "title": "Сверхъестественное",
-   "folder": "Сверхъестественное",
-   "originalTitle": "Supernatural",
-   "original": "Supernatural",
-   "year": "2005–2020",
-   "type": "сериал",
-   "countries": [
-    "США"
-   ],
-   "genres": [
-    "фэнтези",
-    "ужасы",
-    "детектив",
-    "драма",
-    "боевик",
-    "приключения"
-   ],
-   "age": "18+",
-   "premiere": "13 сентября 2005 в мире",
-   "ratings": {
-    "kinopoisk": "8.2",
-    "imdb": "8.4"
-   },
-   "tags": [
-    "сериал"
-   ],
-   "aliases": [
-    "Supernatural"
-   ],
-   "description": "Сериал рассказывает о приключениях братьев Сэма и Дина Винчестеров, которые путешествуют по Соединённым Штатам на чёрном автомобиле Chevrolet Impala 1967 года, расследуют паранормальные явления, многие из которых основаны на американских городских легендах и фольклоре, и сражаются с порождениями зла, такими как демоны и призраки.",
-   "poster": "https://raw.githubusercontent.com/Valya404/myarchive-app-releases/main/catalog/series/supernatural/poster.jpg"
-  }
- ]
+  ]
 }
