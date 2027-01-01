@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "catalogVersion": 17,
-  "updatedAt": "2027-01-01T12:33:34+03:00",
+  "catalogVersion": 18,
+  "updatedAt": "2027-01-01T14:25:00+03:00",
   "contentHash": "7c7b597c37d0dfc5c65bed7fdadb36ceefbaf8af9a206c01b6f0fc6ac3e1fc27",
   "source": {
     "name": "Яндекс Диск · Манхва",
@@ -34799,7 +34799,7 @@
       "date": "",
       "tags": [],
       "order": 1439,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Shönen after school.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/Sho%CC%88nen%20after%20school.pdf"
@@ -34815,7 +34815,7 @@
       "date": "10.09.2024",
       "tags": [],
       "order": 1440,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Акант.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%90%D0%BA%D0%B0%D0%BD%D1%82.pdf"
@@ -34831,7 +34831,7 @@
       "date": "14.03.2018",
       "tags": [],
       "order": 1441,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Бездна.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%91%D0%B5%D0%B7%D0%B4%D0%BD%D0%B0.pdf"
@@ -34847,7 +34847,7 @@
       "date": "17.01.2023",
       "tags": [],
       "order": 1442,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Борьба.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%91%D0%BE%D1%80%D1%8C%D0%B1%D0%B0.pdf"
@@ -34887,7 +34887,7 @@
       "date": "",
       "tags": [],
       "order": 1444,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Бумажный цветок.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%91%D1%83%D0%BC%D0%B0%D0%B6%D0%BD%D1%8B%D0%B8%CC%86%20%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA.pdf"
@@ -34898,12 +34898,12 @@
       "id": "hold-v-zamke-izuchaem-seks-s-raznymi-rasami",
       "comicId": "ya:16233e42e1f4b8f6f7c3|/В_замке_Изучаем_секс_с_разными_расами.pdf",
       "file": "В_замке_Изучаем_секс_с_разными_расами.pdf",
-      "title": "В_замке_Изучаем_секс_с_разными_расами",
+      "title": "В замке Изучаем секс с разными расами",
       "description": "",
       "date": "",
       "tags": [],
       "order": 1445,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/В_замке_Изучаем_секс_с_разными_расами.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%92_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B5_%D0%98%D0%B7%D1%83%D1%87%D0%B0%D0%B5%D0%BC_%D1%81%D0%B5%D0%BA%D1%81_%D1%81_%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%BC%D0%B8_%D1%80%D0%B0%D1%81%D0%B0%D0%BC%D0%B8.pdf"
@@ -34919,7 +34919,7 @@
       "date": "29.09.2022",
       "tags": [],
       "order": 1446,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Верните мне моего Чонгу..pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%92%D0%B5%D1%80%D0%BD%D0%B8%D1%82%D0%B5%20%D0%BC%D0%BD%D0%B5%20%D0%BC%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%A7%D0%BE%D0%BD%D0%B3%D1%83..pdf"
@@ -34935,7 +34935,7 @@
       "date": "24.12.2026",
       "tags": [],
       "order": 1447,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Вишня цветёт после зимы.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%92%D0%B8%D1%88%D0%BD%D1%8F%20%D1%86%D0%B2%D0%B5%D1%82%D0%B5%CC%88%D1%82%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D0%B7%D0%B8%D0%BC%D1%8B.pdf"
@@ -34951,7 +34951,7 @@
       "date": "08.09.2026",
       "tags": [],
       "order": 1448,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Влечение братьев.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%92%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B1%D1%80%D0%B0%D1%82%D1%8C%D0%B5%D0%B2.pdf"
@@ -34967,7 +34967,7 @@
       "date": "10.05.2024",
       "tags": [],
       "order": 1449,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Воплощая тебя.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%92%D0%BE%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D1%8F%20%D1%82%D0%B5%D0%B1%D1%8F.pdf"
@@ -34983,7 +34983,7 @@
       "date": "",
       "tags": [],
       "order": 1450,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Грани неопределённости.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%93%D1%80%D0%B0%D0%BD%D0%B8%20%D0%BD%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%CC%88%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf"
@@ -34999,7 +34999,7 @@
       "date": "28.10.2025",
       "tags": [],
       "order": 1451,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Даже если ты меня не любишь.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%94%D0%B0%D0%B6%D0%B5%20%D0%B5%D1%81%D0%BB%D0%B8%20%D1%82%D1%8B%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%BD%D0%B5%20%D0%BB%D1%8E%D0%B1%D0%B8%D1%88%D1%8C.pdf"
@@ -35015,7 +35015,7 @@
       "date": "",
       "tags": [],
       "order": 1452,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Желанный.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%96%D0%B5%D0%BB%D0%B0%D0%BD%D0%BD%D1%8B%D0%B8%CC%86.pdf"
@@ -35026,12 +35026,12 @@
       "id": "hold-zhurnal-nablyudenii-za-oduvanchikami",
       "comicId": "ya:16233e42e1f4b8f6f7c3|/Журнал_наблюдений_за_одуванчиками.pdf",
       "file": "Журнал_наблюдений_за_одуванчиками.pdf",
-      "title": "Журнал_наблюдений_за_одуванчиками",
+      "title": "Журнал наблюдений за одуванчиками",
       "description": "",
       "date": "",
       "tags": [],
       "order": 1453,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Журнал_наблюдений_за_одуванчиками.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB_%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%CC%86_%D0%B7%D0%B0_%D0%BE%D0%B4%D1%83%D0%B2%D0%B0%D0%BD%D1%87%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8.pdf"
@@ -35067,12 +35067,12 @@
       "id": "hold-igra-pravda-v-kampuse",
       "comicId": "ya:16233e42e1f4b8f6f7c3|/Игра _Правда в кампусе_.pdf",
       "file": "Игра _Правда в кампусе_.pdf",
-      "title": "Игра _Правда в кампусе_",
+      "title": "Игра Правда в кампусе",
       "description": "",
       "date": "",
       "tags": [],
       "order": 1455,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Игра _Правда в кампусе_.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%98%D0%B3%D1%80%D0%B0%20_%D0%9F%D1%80%D0%B0%D0%B2%D0%B4%D0%B0%20%D0%B2%20%D0%BA%D0%B0%D0%BC%D0%BF%D1%83%D1%81%D0%B5_.pdf"
@@ -35136,7 +35136,7 @@
       "date": "14.10.2024",
       "tags": [],
       "order": 1458,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Красавец полуночи.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9A%D1%80%D0%B0%D1%81%D0%B0%D0%B2%D0%B5%D1%86%20%D0%BF%D0%BE%D0%BB%D1%83%D0%BD%D0%BE%D1%87%D0%B8.pdf"
@@ -35147,12 +35147,12 @@
       "id": "hold-krolik-v-period-techki-i-zmei-dlya-orgazma",
       "comicId": "ya:16233e42e1f4b8f6f7c3|/Кролик_в_период_течки_и_змеи_для_оргазма.pdf",
       "file": "Кролик_в_период_течки_и_змеи_для_оргазма.pdf",
-      "title": "Кролик_в_период_течки_и_змеи_для_оргазма",
+      "title": "Кролик в период течки и змеи для оргазма",
       "description": "",
       "date": "",
       "tags": [],
       "order": 1459,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Кролик_в_период_течки_и_змеи_для_оргазма.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9A%D1%80%D0%BE%D0%BB%D0%B8%D0%BA_%D0%B2_%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4_%D1%82%D0%B5%D1%87%D0%BA%D0%B8_%D0%B8_%D0%B7%D0%BC%D0%B5%D0%B8_%D0%B4%D0%BB%D1%8F_%D0%BE%D1%80%D0%B3%D0%B0%D0%B7%D0%BC%D0%B0.pdf"
@@ -35168,7 +35168,7 @@
       "date": "25.12.2023",
       "tags": [],
       "order": 1460,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Кролики Ха Биби.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9A%D1%80%D0%BE%D0%BB%D0%B8%D0%BA%D0%B8%20%D0%A5%D0%B0%20%D0%91%D0%B8%D0%B1%D0%B8.pdf"
@@ -35179,12 +35179,12 @@
       "id": "hold-kukushka-nikogda-ne-pokidaet-gnezdo",
       "comicId": "ya:16233e42e1f4b8f6f7c3|/Кукушка_никогда_не_покидает_гнездо.pdf",
       "file": "Кукушка_никогда_не_покидает_гнездо.pdf",
-      "title": "Кукушка_никогда_не_покидает_гнездо",
+      "title": "Кукушка никогда не покидает гнездо",
       "description": "",
       "date": "",
       "tags": [],
       "order": 1461,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Кукушка_никогда_не_покидает_гнездо.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9A%D1%83%D0%BA%D1%83%D1%88%D0%BA%D0%B0_%D0%BD%D0%B8%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0_%D0%BD%D0%B5_%D0%BF%D0%BE%D0%BA%D0%B8%D0%B4%D0%B0%D0%B5%D1%82_%D0%B3%D0%BD%D0%B5%D0%B7%D0%B4%D0%BE.pdf"
@@ -35200,7 +35200,7 @@
       "date": "22.06.2025",
       "tags": [],
       "order": 1462,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Любовь со вкусом сливовых конфет.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9B%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C%20%D1%81%D0%BE%20%D0%B2%D0%BA%D1%83%D1%81%D0%BE%D0%BC%20%D1%81%D0%BB%D0%B8%D0%B2%D0%BE%D0%B2%D1%8B%D1%85%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%82.pdf"
@@ -35216,7 +35216,7 @@
       "date": "04.10.2026",
       "tags": [],
       "order": 1463,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Место, где рос ликорис.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9C%D0%B5%D1%81%D1%82%D0%BE%2C%20%D0%B3%D0%B4%D0%B5%20%D1%80%D0%BE%D1%81%20%D0%BB%D0%B8%D0%BA%D0%BE%D1%80%D0%B8%D1%81.pdf"
@@ -35256,7 +35256,7 @@
       "date": "17.02.2025",
       "tags": [],
       "order": 1465,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Мне в тягость твоя игра.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9C%D0%BD%D0%B5%20%D0%B2%20%D1%82%D1%8F%D0%B3%D0%BE%D1%81%D1%82%D1%8C%20%D1%82%D0%B2%D0%BE%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0.pdf"
@@ -35272,7 +35272,7 @@
       "date": "27.07.2025",
       "tags": [],
       "order": 1466,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Не замечая границ.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9D%D0%B5%20%D0%B7%D0%B0%D0%BC%D0%B5%D1%87%D0%B0%D1%8F%20%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%86.pdf"
@@ -35312,7 +35312,7 @@
       "date": "12.11.2024",
       "tags": [],
       "order": 1468,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Нет импульса.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9D%D0%B5%D1%82%20%D0%B8%D0%BC%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%B0.pdf"
@@ -35352,7 +35352,7 @@
       "date": "",
       "tags": [],
       "order": 1470,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Ничего не могу с собой поделать.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9D%D0%B8%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B5%20%D0%BC%D0%BE%D0%B3%D1%83%20%D1%81%20%D1%81%D0%BE%D0%B1%D0%BE%D0%B8%CC%86%20%D0%BF%D0%BE%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C.pdf"
@@ -35368,7 +35368,7 @@
       "date": "31.08.2026",
       "tags": [],
       "order": 1471,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Однополая любовь.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9E%D0%B4%D0%BD%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0%D1%8F%20%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C.pdf"
@@ -35384,7 +35384,7 @@
       "date": "",
       "tags": [],
       "order": 1472,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Панорамный вид.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%BD%D1%8B%D0%B8%CC%86%20%D0%B2%D0%B8%D0%B4.pdf"
@@ -35400,7 +35400,7 @@
       "date": "",
       "tags": [],
       "order": 1473,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Плохой пёс.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9F%D0%BB%D0%BE%D1%85%D0%BE%D0%B8%CC%86%20%D0%BF%D0%B5%CC%88%D1%81.pdf"
@@ -35416,7 +35416,7 @@
       "date": "30.11.2025",
       "tags": [],
       "order": 1474,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Пожалуйста, научите меня.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9F%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B8%CC%86%D1%81%D1%82%D0%B0%2C%20%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%82%D0%B5%20%D0%BC%D0%B5%D0%BD%D1%8F.pdf"
@@ -35427,12 +35427,12 @@
       "id": "hold-pozhalui-sta-polyubi-dazhe-takuyu-krysu",
       "comicId": "ya:16233e42e1f4b8f6f7c3|/Пожалуйста,_полюби_даже_такую_крысу.pdf",
       "file": "Пожалуйста,_полюби_даже_такую_крысу.pdf",
-      "title": "Пожалуйста,_полюби_даже_такую_крысу",
+      "title": "Пожалуйста, полюби даже такую крысу",
       "description": "",
       "date": "",
       "tags": [],
       "order": 1475,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Пожалуйста,_полюби_даже_такую_крысу.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9F%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B8%CC%86%D1%81%D1%82%D0%B0%2C_%D0%BF%D0%BE%D0%BB%D1%8E%D0%B1%D0%B8_%D0%B4%D0%B0%D0%B6%D0%B5_%D1%82%D0%B0%D0%BA%D1%83%D1%8E_%D0%BA%D1%80%D1%8B%D1%81%D1%83.pdf"
@@ -35448,7 +35448,7 @@
       "date": "03.05.2026",
       "tags": [],
       "order": 1476,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Пока-пока.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9F%D0%BE%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BA%D0%B0.pdf"
@@ -35464,7 +35464,7 @@
       "date": "18.05.2025",
       "tags": [],
       "order": 1477,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Причина желать альфу.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9F%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D0%B0%20%D0%B6%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B0%D0%BB%D1%8C%D1%84%D1%83.pdf"
@@ -35480,7 +35480,7 @@
       "date": "",
       "tags": [],
       "order": 1478,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Пробивающийся солнечный свет.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9F%D1%80%D0%BE%D0%B1%D0%B8%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B8%CC%86%D1%81%D1%8F%20%D1%81%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D1%8B%D0%B8%CC%86%20%D1%81%D0%B2%D0%B5%D1%82.pdf"
@@ -35496,7 +35496,7 @@
       "date": "",
       "tags": [],
       "order": 1479,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Проклятие в главной роли.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9F%D1%80%D0%BE%D0%BA%D0%BB%D1%8F%D1%82%D0%B8%D0%B5%20%D0%B2%20%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B8%CC%86%20%D1%80%D0%BE%D0%BB%D0%B8.pdf"
@@ -35536,7 +35536,7 @@
       "date": "",
       "tags": [],
       "order": 1481,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Пурпурный.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%9F%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BD%D1%8B%D0%B8%CC%86.pdf"
@@ -35547,12 +35547,12 @@
       "id": "hold-rebe-nok-privede-nnyi-masterom-podozritelnyi",
       "comicId": "ya:16233e42e1f4b8f6f7c3|/Ребёнок,_приведённый_мастером,_подозрительный!.pdf",
       "file": "Ребёнок,_приведённый_мастером,_подозрительный!.pdf",
-      "title": "Ребёнок,_приведённый_мастером,_подозрительный!",
+      "title": "Ребёнок, приведённый мастером, подозрительный!",
       "description": "",
       "date": "",
       "tags": [],
       "order": 1482,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Ребёнок,_приведённый_мастером,_подозрительный!.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A0%D0%B5%D0%B1%D0%B5%CC%88%D0%BD%D0%BE%D0%BA%2C_%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D0%B4%D0%B5%CC%88%D0%BD%D0%BD%D1%8B%D0%B8%CC%86_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%BE%D0%BC%2C_%D0%BF%D0%BE%D0%B4%D0%BE%D0%B7%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B8%CC%86%21.pdf"
@@ -35568,7 +35568,7 @@
       "date": "11.05.2024",
       "tags": [],
       "order": 1483,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Сегодня солнечно.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A1%D0%B5%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F%20%D1%81%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%BE.pdf"
@@ -35584,7 +35584,7 @@
       "date": "",
       "tags": [],
       "order": 1484,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Секрет увлечённости омеги К.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A1%D0%B5%D0%BA%D1%80%D0%B5%D1%82%20%D1%83%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%CC%88%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%BE%D0%BC%D0%B5%D0%B3%D0%B8%20%D0%9A.pdf"
@@ -35595,12 +35595,12 @@
       "id": "hold-sekretnye-zapisi-nachala-i-kontsa-ekzortsista",
       "comicId": "ya:16233e42e1f4b8f6f7c3|/Секретные_записи_начала_и_конца_экзорциста.pdf",
       "file": "Секретные_записи_начала_и_конца_экзорциста.pdf",
-      "title": "Секретные_записи_начала_и_конца_экзорциста",
+      "title": "Секретные записи начала и конца экзорциста",
       "description": "",
       "date": "",
       "tags": [],
       "order": 1485,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Секретные_записи_начала_и_конца_экзорциста.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A1%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D1%8B%D0%B5_%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8_%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0_%D0%B8_%D0%BA%D0%BE%D0%BD%D1%86%D0%B0_%D1%8D%D0%BA%D0%B7%D0%BE%D1%80%D1%86%D0%B8%D1%81%D1%82%D0%B0.pdf"
@@ -35640,7 +35640,7 @@
       "date": "05.12.2024",
       "tags": [],
       "order": 1487,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Следуя лишь пути цветов.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A1%D0%BB%D0%B5%D0%B4%D1%83%D1%8F%20%D0%BB%D0%B8%D1%88%D1%8C%20%D0%BF%D1%83%D1%82%D0%B8%20%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2.pdf"
@@ -35656,7 +35656,7 @@
       "date": "",
       "tags": [],
       "order": 1488,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Сухарь Мёнтэ!.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A1%D1%83%D1%85%D0%B0%D1%80%D1%8C%20%D0%9C%D0%B5%CC%88%D0%BD%D1%82%D1%8D%21.pdf"
@@ -35692,17 +35692,25 @@
       "id": "hold-tebe-kto-ne-slyshit-moego-neschastya",
       "comicId": "ya:16233e42e1f4b8f6f7c3|/Тебе,_кто_не_слышит_моего_несчастья.pdf",
       "file": "Тебе,_кто_не_слышит_моего_несчастья.pdf",
-      "title": "Тебе,_кто_не_слышит_моего_несчастья",
-      "description": "",
-      "date": "",
-      "tags": [],
+      "title": "Тебе, кто не слышит моего несчастья",
+      "description": "Сухо с самого детства любил только Тэёна. Как только он стал взрослым, то сразу же признался ему в чувствах, но был отвергнут. «Очнись, Со Сухо. Я тебя вырастил. Ты мой младший брат и единственная семья» — сказал ему Тэён. Но Сухо был уверен: Мун Тэён любит его…",
+      "date": "01.01.2027",
+      "tags": [
+        "маньхуа",
+        "завершено"
+      ],
       "order": 1490,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Тебе,_кто_не_слышит_моего_несчастья.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A2%D0%B5%D0%B1%D0%B5%2C_%D0%BA%D1%82%D0%BE_%D0%BD%D0%B5_%D1%81%D0%BB%D1%8B%D1%88%D0%B8%D1%82_%D0%BC%D0%BE%D0%B5%D0%B3%D0%BE_%D0%BD%D0%B5%D1%81%D1%87%D0%B0%D1%81%D1%82%D1%8C%D1%8F.pdf"
       },
-      "screenshots": []
+      "screenshots": [],
+      "poster": {
+        "path": "comics/hold-tebe-kto-ne-slyshit-moego-neschastya/poster.jpg",
+        "bytes": 106507,
+        "sha256": "cefaca3aae056cd15d36732ac97023b9227745f599310d7732d4117098bb6ec2"
+      }
     },
     {
       "id": "hold-ukroschenie-igromana",
@@ -35713,7 +35721,7 @@
       "date": "25.11.2022",
       "tags": [],
       "order": 1491,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Укрощение игромана.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A3%D0%BA%D1%80%D0%BE%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%D0%B3%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%D0%B0.pdf"
@@ -35729,7 +35737,7 @@
       "date": "17.09.2024",
       "tags": [],
       "order": 1492,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Учитель, тише!.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A3%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%2C%20%D1%82%D0%B8%D1%88%D0%B5%21.pdf"
@@ -35745,7 +35753,7 @@
       "date": "",
       "tags": [],
       "order": 1493,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Финал безответной любви.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB%20%D0%B1%D0%B5%D0%B7%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D0%BD%D0%BE%D0%B8%CC%86%20%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8.pdf"
@@ -35761,7 +35769,7 @@
       "date": "01.10.2024",
       "tags": [],
       "order": 1494,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Хороший день для Ын Су.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%20%D0%B4%D0%BB%D1%8F%20%D0%AB%D0%BD%20%D0%A1%D1%83.pdf"
@@ -35777,7 +35785,7 @@
       "date": "",
       "tags": [],
       "order": 1495,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Цикличный удар.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A6%D0%B8%D0%BA%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B8%CC%86%20%D1%83%D0%B4%D0%B0%D1%80.pdf"
@@ -35793,7 +35801,7 @@
       "date": "28.07.2025",
       "tags": [],
       "order": 1496,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Челлендж с поцелуем.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%A7%D0%B5%D0%BB%D0%BB%D0%B5%D0%BD%D0%B4%D0%B6%20%D1%81%20%D0%BF%D0%BE%D1%86%D0%B5%D0%BB%D1%83%D0%B5%D0%BC.pdf"
@@ -35809,7 +35817,7 @@
       "date": "23.07.2025",
       "tags": [],
       "order": 1497,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Я попал в волшебную юность.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%AF%20%D0%BF%D0%BE%D0%BF%D0%B0%D0%BB%20%D0%B2%20%D0%B2%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D0%BD%D1%83%D1%8E%20%D1%8E%D0%BD%D0%BE%D1%81%D1%82%D1%8C.pdf"
@@ -35825,7 +35833,7 @@
       "date": "",
       "tags": [],
       "order": 1498,
-      "hidden": true,
+      "hidden": false,
       "disk": {
         "path": "/Я тебя люблю.pdf",
         "url": "https://disk.yandex.ru/d/BmfWPyZYlOoCBg/%D0%AF%20%D1%82%D0%B5%D0%B1%D1%8F%20%D0%BB%D1%8E%D0%B1%D0%BB%D1%8E.pdf"
