@@ -1,16 +1,16 @@
 {
-  "versionCode": 148,
-  "versionName": "3.2.10",
-  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.10/MyArchive-3.2.10.apk",
-  "downloadUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.10/MyArchive-3.2.10.apk",
-  "sha256": "ff12a3b0b41f6a4d5d83b21e4a80bc74a451fb5fde502ea9397192466b635c3f",
+  "versionCode": 149,
+  "versionName": "3.2.11",
+  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.11/MyArchive-3.2.11.apk",
+  "downloadUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.11/MyArchive-3.2.11.apk",
+  "sha256": "d237afaf80d3e10abaadffbf47884750cee4d6c2956cb643d2e9aaf4255f37d7",
   "sizeBytes": 10992279,
   "releasedAt": "2027-01-01",
-  "changelog": "Добавление и редактирование фильмов, сериалов и комиксов прямо из приложения",
+  "changelog": "Поиск по облаку при выборе файла и полностью видимая кнопка «Опубликовать»",
   "highlights": [
-    "Кнопка «+» для владельца в разделах «Кино» и «Комиксы» с автопоиском постера, описания и рейтингов",
-    "Редактирование и скрытие карточек фильмов, сериалов и комиксов без обновления приложения",
-    "Облачное обновление каталогов фильмов, сериалов и комиксов у всех пользователей сразу после публикации"
+    "Поиск по названию файла или папки в окне выбора из облака",
+    "Кнопка «Опубликовать» больше не перекрывается системной панелью",
+    "Комикс, опубликованный владельцем, показывается даже если раньше был скрыт в каталоге"
   ],
   "storiesSite": "noirdotink.wordpress.com"
 }
