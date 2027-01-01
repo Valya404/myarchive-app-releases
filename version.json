@@ -1,16 +1,17 @@
 {
-  "versionCode": 149,
-  "versionName": "3.2.11",
-  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.11/MyArchive-3.2.11.apk",
-  "downloadUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.11/MyArchive-3.2.11.apk",
-  "sha256": "d237afaf80d3e10abaadffbf47884750cee4d6c2956cb643d2e9aaf4255f37d7",
-  "sizeBytes": 10992279,
+  "versionCode": 150,
+  "versionName": "3.2.12",
+  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.12/MyArchive-3.2.12.apk",
+  "downloadUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.12/MyArchive-3.2.12.apk",
+  "sha256": "a56ba3f2e3db1732c5b1949ce45e382151390ba7278c7cf6c0d4644d07d048b8",
+  "sizeBytes": 11025047,
   "releasedAt": "2027-01-01",
-  "changelog": "Поиск по облаку при выборе файла и полностью видимая кнопка «Опубликовать»",
+  "changelog": "Части одной истории автоматически собираются в карточку-серию",
   "highlights": [
-    "Поиск по названию файла или папки в окне выбора из облака",
-    "Кнопка «Опубликовать» больше не перекрывается системной панелью",
-    "Комикс, опубликованный владельцем, показывается даже если раньше был скрыт в каталоге"
+    "Комиксы, истории, аудиоистории и кино: «часть 1», «серия 2», «том 3», номер в конце и римские цифры объединяются в серию",
+    "Карточка серии показывает постер первой части и число частей, внутри части идут по порядку",
+    "При поиске находятся и серия, и отдельные части",
+    "В настройках есть переключатель «Группировать серии», по умолчанию включён"
   ],
   "storiesSite": "noirdotink.wordpress.com"
 }
