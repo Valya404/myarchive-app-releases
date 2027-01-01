@@ -1,16 +1,16 @@
 {
-  "versionCode": 147,
-  "versionName": "3.2.9",
-  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.9/MyArchive-3.2.9.apk",
-  "downloadUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.9/MyArchive-3.2.9.apk",
-  "sha256": "7fba89eddfcb980f7c80b66a7f1fab87b1aa896e037c3fae2343264924ac05d9",
-  "sizeBytes": 10959511,
-  "releasedAt": "2026-12-29",
-  "changelog": "Истории теперь загружаются с нового сайта",
+  "versionCode": 148,
+  "versionName": "3.2.10",
+  "apkUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.10/MyArchive-3.2.10.apk",
+  "downloadUrl": "https://github.com/Valya404/myarchive-app-releases/releases/download/v3.2.10/MyArchive-3.2.10.apk",
+  "sha256": "ff12a3b0b41f6a4d5d83b21e4a80bc74a451fb5fde502ea9397192466b635c3f",
+  "sizeBytes": 10992279,
+  "releasedAt": "2027-01-01",
+  "changelog": "Добавление и редактирование фильмов, сериалов и комиксов прямо из приложения",
   "highlights": [
-    "Истории теперь загружаются с нового сайта",
-    "Сохранённые истории остаются доступны, если сайт временно недоступен",
-    "Избранное, скачанные истории и прогресс чтения сохранены"
+    "Кнопка «+» для владельца в разделах «Кино» и «Комиксы» с автопоиском постера, описания и рейтингов",
+    "Редактирование и скрытие карточек фильмов, сериалов и комиксов без обновления приложения",
+    "Облачное обновление каталогов фильмов, сериалов и комиксов у всех пользователей сразу после публикации"
   ],
   "storiesSite": "noirdotink.wordpress.com"
 }
